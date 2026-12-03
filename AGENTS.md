@@ -18,6 +18,7 @@ npm install && npm --prefix server install && npm --prefix client install
 - `npm run dev` — server + client together
 - `npm run build` — build server and client
 - `npm test` — run vitest (tests live next to sources as `*.test.ts`)
+- `scripts/macos-autostart.sh install|uninstall|restart|status` — run the built app at macOS login (LaunchAgents, logs in `~/Library/Logs/Paloma`)
 
 ## Conventions
 - TypeScript everywhere; run `npm run build` to type-check before finishing.
